@@ -4,63 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Amara | Timeless 925 Sterling Silver</title>
+    <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         /* =========================================
-           AMARA LIGHT THEMES & VELVET INSPIRATION
+           AMARA - THE GREEN & OLIVE COLLECTION
            ========================================= */
         :root {
-            /* 1. Royal Navy Velvet (الأزرق الملكي الداكن) - الافتراضي */
-            --bg-color: #F4F6F9; 
-            --primary-color: #0B1D3A; 
-            --accent-color: #C5A880; 
-            --text-color: #0B1D3A; 
-            --btn-text: #F4F6F9; 
-            --secondary-bg: #E8ECEF;
-            --velvet-img: url('https://images.unsplash.com/photo-1552084117-56a98a9947aa?auto=format&fit=crop&w=800&q=80'); 
-            --velvet-name: 'Royal Navy Velvet';
-        }
-        .theme-emerald {
-            /* 2. Deep Emerald Velvet (الأخضر الزيتي العميق) */
-            --bg-color: #F0F4F1; --primary-color: #113321; --accent-color: #D4AF37; 
-            --text-color: #113321; --btn-text: #F0F4F1; --secondary-bg: #E1E8E3;
-            --velvet-img: url('https://images.unsplash.com/photo-1599814476831-b01bf6403072?auto=format&fit=crop&w=800&q=80');
+            /* 1. Deep Emerald (أخضر زمردي داكن) - الافتراضي */
+            --bg-color: #F0F4F1; --primary-color: #0A321D; --accent-color: #D4AF37; 
+            --text-color: #0A321D; --btn-text: #F0F4F1; --secondary-bg: #E3EBE5;
             --velvet-name: 'Deep Emerald Velvet';
         }
-        .theme-obsidian {
-            /* 3. Obsidian Black Velvet (الأسود الفاحم) */
-            --bg-color: #FAFAFA; --primary-color: #111111; --accent-color: #C19A6B; 
-            --text-color: #222222; --btn-text: #FAFAFA; --secondary-bg: #F0F0F0;
-            --velvet-img: url('https://images.unsplash.com/photo-1502389614483-e475fc34407e?auto=format&fit=crop&w=800&q=80');
-            --velvet-name: 'Obsidian Black Velvet';
+        .theme-hunter {
+            /* 2. Hunter Green (أخضر داكن جداً يميل للأسود) */
+            --bg-color: #F2F3F2; --primary-color: #1B2621; --accent-color: #C19A6B; 
+            --text-color: #1B2621; --btn-text: #F2F3F2; --secondary-bg: #E4E7E5;
+            --velvet-name: 'Hunter Green Velvet';
         }
-        .theme-burgundy {
-            /* 4. Deep Burgundy Velvet (العنابي الداكن) */
-            --bg-color: #FFF7F8; --primary-color: #4A1525; --accent-color: #D4A5B4; 
-            --text-color: #4A1525; --btn-text: #FFF7F8; --secondary-bg: #F5EAEB;
-            --velvet-img: url('https://images.unsplash.com/photo-1589926315570-5b5e7dcb46a4?auto=format&fit=crop&w=800&q=80');
-            --velvet-name: 'Deep Burgundy Velvet';
+        .theme-forest {
+            /* 3. Forest Green (أخضر غابة غني) */
+            --bg-color: #F3F5F2; --primary-color: #1E3826; --accent-color: #C5A880; 
+            --text-color: #1E3826; --btn-text: #F3F5F2; --secondary-bg: #E6EAE7;
+            --velvet-name: 'Forest Green Velvet';
         }
-        .theme-mauve {
-            /* 5. Dusty Mauve Velvet (الوردي الترابي) */
-            --bg-color: #FDF9F9; --primary-color: #6D4C5B; --accent-color: #CBAEAE; 
-            --text-color: #4A3A40; --btn-text: #FDF9F9; --secondary-bg: #F5EEF0;
-            --velvet-img: url('https://images.unsplash.com/photo-1518112028646-9934c9c1b302?auto=format&fit=crop&w=800&q=80');
-            --velvet-name: 'Antique Rose Velvet';
+        .theme-olive {
+            /* 4. Vintage Olive (زيتي كلاسيكي دافئ) */
+            --bg-color: #F6F5F2; --primary-color: #4A5034; --accent-color: #D4AF37; 
+            --text-color: #2E3322; --btn-text: #F6F5F2; --secondary-bg: #EBEAE4;
+            --velvet-name: 'Vintage Olive Velvet';
         }
-        .theme-charcoal {
-            /* 6. Charcoal Grey Velvet (الرمادي الفحمي) */
-            --bg-color: #F5F5F5; --primary-color: #333333; --accent-color: #A0A0A0; 
-            --text-color: #333333; --btn-text: #F5F5F5; --secondary-bg: #EAEAEA;
-            --velvet-img: url('https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?auto=format&fit=crop&w=800&q=80');
-            --velvet-name: 'Charcoal Grey Velvet';
+        .theme-moss {
+            /* 5. Dark Moss (أخضر طحلبي/زيتي غامق) */
+            --bg-color: #F4F4F0; --primary-color: #38422B; --accent-color: #D4B886; 
+            --text-color: #242B1B; --btn-text: #F4F4F0; --secondary-bg: #E8E8E1;
+            --velvet-name: 'Dark Moss Velvet';
         }
-        .theme-taupe {
-            /* 7. Caramel Taupe Velvet (البيج / الكراميل) */
-            --bg-color: #F9F6F0; --primary-color: #5C4A3D; --accent-color: #C5A880; 
-            --text-color: #4A3A2F; --btn-text: #F9F6F0; --secondary-bg: #EFEBE4;
-            --velvet-img: url('https://images.unsplash.com/photo-1509631179647-0c92257d4cc6?auto=format&fit=crop&w=800&q=80');
-            --velvet-name: 'Warm Taupe Velvet';
+        .theme-sage {
+            /* 6. Dark Sage (أخضر مريمية داكن يميل للرمادي) */
+            --bg-color: #F0F4F3; --primary-color: #3A534B; --accent-color: #B8A898; 
+            --text-color: #1E2D28; --btn-text: #F0F4F3; --secondary-bg: #E1E9E7;
+            --velvet-name: 'Dark Sage Velvet';
         }
 
         /* Base Styles */
@@ -95,12 +79,24 @@
         .hero-btns { display: flex; gap: 15px; flex-wrap: wrap; }
         .hero-img { flex: 1; height: auto; aspect-ratio: 3/4; object-fit: cover; width: 100%; max-width: 500px; border-radius: 2px; box-shadow: 0 20px 40px rgba(0,0,0,0.04);}
 
-        /* VELVET SHOWCASE SECTION (NEW) */
+        /* VELVET SHOWCASE SECTION (Dynamically Tinted) */
         .velvet-showcase { display: flex; align-items: center; border-top: 1px solid rgba(0,0,0,0.05); border-bottom: 1px solid rgba(0,0,0,0.05); }
-        .velvet-info { flex: 1; padding: 80px 8%; background-color: var(--secondary-bg); transition: background-color 0.5s ease;}
-        .velvet-info h2 { font-size: clamp(32px, 4vw, 46px); margin-bottom: 25px; color: var(--primary-color); font-weight: 400;}
+        .velvet-info { flex: 1; padding: 80px 8%; background-color: var(--secondary-bg); transition: background-color 0.5s ease; height: 500px; display: flex; flex-direction: column; justify-content: center;}
+        .velvet-info h2 { font-size: clamp(32px, 4vw, 46px); margin-bottom: 10px; color: var(--primary-color); font-weight: 400;}
+        .velvet-name { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--accent-color); margin-bottom: 25px;}
         .velvet-info p { font-size: 14px; opacity: 0.8; margin-bottom: 35px; line-height: 1.8; font-weight: 300;}
-        .velvet-image { flex: 1; height: 500px; background-image: var(--velvet-img); background-size: cover; background-position: center; transition: background-image 0.5s ease-in-out; }
+        
+        /* The Magic Velvet Image - Blends greyscale velvet with the primary color */
+        .velvet-image { 
+            flex: 1; 
+            height: 500px; 
+            background-image: url('https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?auto=format&fit=crop&w=800&q=80&grayscale'); 
+            background-size: cover; 
+            background-position: center; 
+            background-color: var(--primary-color);
+            background-blend-mode: multiply;
+            transition: background-color 0.5s ease-in-out; 
+        }
 
         /* Categories Section */
         .categories { padding: 60px 5%; text-align: center; }
@@ -133,7 +129,7 @@
             .hero-btns { justify-content: center; flex-direction: column; width: 100%; gap: 10px;}
             .hero-btns .btn { width: 100%; }
             .velvet-showcase { flex-direction: column; }
-            .velvet-info { padding: 50px 5%; text-align: center; }
+            .velvet-info { padding: 50px 5%; text-align: center; height: auto;}
             .velvet-image { width: 100%; height: 350px; }
         }
     </style>
@@ -167,14 +163,14 @@
         <img src="https://images.unsplash.com/photo-1599643478514-4a820c56a8f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Amara Jewelry" class="hero-img">
     </section>
 
-    <!-- NEW SECTION: The Velvet Experience -->
+    <!-- The Velvet Experience (Changes Color dynamically) -->
     <section class="velvet-showcase">
         <div class="velvet-info">
             <h2>The Velvet Backdrop</h2>
-            <p>At Amara, the unboxing experience is just as precious as the silver itself. The image on the right displays the exact velvet fabric tone that will line your jewelry boxes and serve as the canvas for our photography. Notice how this color anchors the light, airy feel of the brand.</p>
+            <div class="velvet-name" id="velvet-title">Deep Emerald Velvet</div>
+            <p>The image on the right perfectly simulates how your silver jewelry will look against the chosen fabric tone. We use advanced blend-modes to show you the exact shade of your brand identity translated into luxurious velvet.</p>
             <a href="#" class="btn btn-outline">Discover Packaging</a>
         </div>
-        <!-- This div changes its background image dynamically based on the selected theme -->
         <div class="velvet-image"></div>
     </section>
 
@@ -228,21 +224,24 @@
         </div>
     </footer>
 
-    <!-- Theme Switcher -->
+    <!-- Theme Switcher (Greens & Olives Only) -->
     <div class="switcher">
-        <span>Velvet Tones:</span>
-        <button onclick="changeTheme('', this)" class="active-btn">Navy Blue</button>
-        <button onclick="changeTheme('theme-emerald', this)">Emerald Green</button>
-        <button onclick="changeTheme('theme-obsidian', this)">Black Obsidian</button>
-        <button onclick="changeTheme('theme-burgundy', this)">Deep Burgundy</button>
-        <button onclick="changeTheme('theme-mauve', this)">Dusty Rose</button>
-        <button onclick="changeTheme('theme-charcoal', this)">Charcoal Grey</button>
-        <button onclick="changeTheme('theme-taupe', this)">Caramel Taupe</button>
+        <span>Green & Olive Tones:</span>
+        <button onclick="changeTheme('', 'Deep Emerald Velvet', this)" class="active-btn">Deep Emerald</button>
+        <button onclick="changeTheme('theme-hunter', 'Hunter Green Velvet', this)">Hunter Green</button>
+        <button onclick="changeTheme('theme-forest', 'Forest Green Velvet', this)">Forest Green</button>
+        <button onclick="changeTheme('theme-olive', 'Vintage Olive Velvet', this)">Vintage Olive</button>
+        <button onclick="changeTheme('theme-moss', 'Dark Moss Velvet', this)">Dark Moss</button>
+        <button onclick="changeTheme('theme-sage', 'Dark Sage Velvet', this)">Dark Sage</button>
     </div>
 
     <script>
-        function changeTheme(themeName, btnElement) {
+        function changeTheme(themeName, velvetName, btnElement) {
             document.body.className = themeName;
+            
+            // Update the velvet title dynamically
+            document.getElementById('velvet-title').innerText = velvetName;
+            
             var buttons = document.querySelectorAll('.switcher button');
             buttons.forEach(function(btn) {
                 btn.classList.remove('active-btn');
