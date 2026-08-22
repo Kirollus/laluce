@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>La Luce | Timeless 925 Sterling Silver</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -12,106 +12,127 @@
             --text-color: #1A3626; --btn-text: #F9F6F0; --secondary-bg: #EAE5D9;
         }
         .theme-navy {
-            /* Theme 2: Midnight Navy & Silver */
             --bg-color: #F0F2F5; --primary-color: #1B263B; --accent-color: #778DA9; 
             --text-color: #1B263B; --btn-text: #F0F2F5; --secondary-bg: #E0E1DD;
         }
         .theme-burgundy {
-            /* Theme 3: Deep Burgundy & Beige */
             --bg-color: #F5EFE6; --primary-color: #4A1525; --accent-color: #D4AF37; 
             --text-color: #4A1525; --btn-text: #F5EFE6; --secondary-bg: #E8DFD1;
         }
         .theme-onyx {
-            /* Theme 4: Onyx & Champagne */
             --bg-color: #FAFAFA; --primary-color: #111111; --accent-color: #D4B886; 
             --text-color: #111111; --btn-text: #FAFAFA; --secondary-bg: #EEEEEE;
         }
         .theme-rose {
-            /* Theme 5: Dusty Rose & Charcoal */
             --bg-color: #FDF8F5; --primary-color: #2C2C2C; --accent-color: #CBAEAE; 
             --text-color: #2C2C2C; --btn-text: #FDF8F5; --secondary-bg: #F4EBE6;
         }
         .theme-forest {
-            /* Theme 6: Forest Green & Pure Gold */
             --bg-color: #121A16; --primary-color: #D4AF37; --accent-color: #F9F6F0; 
             --text-color: #F9F6F0; --btn-text: #121A16; --secondary-bg: #1A2620;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-color); color: var(--text-color); transition: all 0.5s ease; line-height: 1.6; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-color); color: var(--text-color); transition: all 0.5s ease; line-height: 1.6; overflow-x: hidden; }
         h1, h2, h3, .logo { font-family: 'Playfair Display', serif; }
 
-        /* Switcher */
-        .switcher { text-align: center; padding: 15px; background: #fff; border-bottom: 1px solid #ddd; position: fixed; bottom: 0; width: 100%; z-index: 1000; box-shadow: 0 -2px 10px rgba(0,0,0,0.1); }
-        .switcher button { margin: 0 4px; padding: 8px 12px; cursor: pointer; border: 1px solid #ccc; background: #fafafa; font-family: 'Montserrat', sans-serif; font-size: 12px; transition: 0.3s; }
-        .switcher button:hover { background: #eee; }
-
         /* Marquee Announcement */
-        .marquee-wrapper { background-color: var(--primary-color); color: var(--btn-text); overflow: hidden; padding: 10px 0; white-space: nowrap; }
-        .marquee { display: inline-block; animation: marquee 20s linear infinite; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
-        .marquee span { margin: 0 40px; }
+        .marquee-wrapper { background-color: var(--primary-color); color: var(--btn-text); overflow: hidden; padding: 10px 0; white-space: nowrap; width: 100%; }
+        .marquee { display: inline-block; animation: marquee 20s linear infinite; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+        .marquee span { margin: 0 20px; }
         @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
         /* Header */
-        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; border-bottom: 1px solid rgba(128,128,128,0.2); }
-        .logo { font-size: 32px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; }
-        nav a { margin: 0 15px; text-decoration: none; color: var(--text-color); font-size: 12px; text-transform: uppercase; font-weight: 600; letter-spacing: 1.5px; transition: color 0.3s;}
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; border-bottom: 1px solid rgba(128,128,128,0.2); flex-wrap: wrap; gap: 15px; }
+        .logo { font-size: 28px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; text-align: center; }
+        nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+        nav a { text-decoration: none; color: var(--text-color); font-size: 11px; text-transform: uppercase; font-weight: 600; letter-spacing: 1.5px; transition: color 0.3s;}
         nav a:hover { color: var(--accent-color); }
-        .header-icons span { margin-left: 20px; font-size: 13px; font-weight: 600; cursor: pointer; text-transform: uppercase; letter-spacing: 1px;}
+        .header-icons { display: flex; gap: 15px; }
+        .header-icons span { font-size: 11px; font-weight: 600; cursor: pointer; text-transform: uppercase; letter-spacing: 1px;}
 
         /* Buttons */
-        .btn { display: inline-block; background-color: var(--primary-color); color: var(--btn-text); padding: 14px 35px; text-decoration: none; font-size: 12px; text-transform: uppercase; font-weight: 600; letter-spacing: 2px; border: 1px solid var(--primary-color); cursor: pointer; transition: 0.4s; }
+        .btn { display: inline-block; background-color: var(--primary-color); color: var(--btn-text); padding: 14px 30px; text-decoration: none; font-size: 12px; text-transform: uppercase; font-weight: 600; letter-spacing: 2px; border: 1px solid var(--primary-color); cursor: pointer; transition: 0.4s; text-align: center; width: auto; }
         .btn:hover { background-color: transparent; color: var(--primary-color); }
         .btn-outline { background-color: transparent; color: var(--text-color); border: 1px solid var(--text-color); }
         .btn-outline:hover { background-color: var(--text-color); color: var(--bg-color); }
 
         /* Hero */
-        .hero { display: flex; align-items: center; justify-content: space-between; padding: 80px 8%; min-height: 80vh; }
-        .hero-text { max-width: 45%; }
-        .hero-text h1 { font-size: 64px; margin-bottom: 20px; line-height: 1.1; font-weight: 400;}
+        .hero { display: flex; align-items: center; justify-content: space-between; padding: 60px 5%; min-height: 70vh; gap: 40px; }
+        .hero-text { flex: 1; max-width: 600px; }
+        .hero-text h1 { font-size: clamp(40px, 5vw, 64px); margin-bottom: 20px; line-height: 1.1; font-weight: 400;}
         .hero-text h1 i { font-style: italic; color: var(--accent-color); }
-        .hero-text p { font-size: 16px; margin-bottom: 40px; opacity: 0.85; }
-        .hero-btns { display: flex; gap: 15px; }
-        .hero-img { width: 45%; height: 600px; object-fit: cover; }
+        .hero-text p { font-size: 15px; margin-bottom: 40px; opacity: 0.85; }
+        .hero-btns { display: flex; gap: 15px; flex-wrap: wrap; }
+        .hero-img { flex: 1; height: auto; aspect-ratio: 4/5; object-fit: cover; width: 100%; max-width: 500px; }
 
         /* Infinite Text Banner */
-        .banner-text { background-color: var(--secondary-bg); padding: 30px 0; text-align: center; border-top: 1px solid rgba(128,128,128,0.2); border-bottom: 1px solid rgba(128,128,128,0.2); font-family: 'Playfair Display', serif; font-size: 24px; font-style: italic; }
+        .banner-text { background-color: var(--secondary-bg); padding: 30px 5%; text-align: center; border-top: 1px solid rgba(128,128,128,0.2); border-bottom: 1px solid rgba(128,128,128,0.2); font-family: 'Playfair Display', serif; font-size: clamp(18px, 3vw, 24px); font-style: italic; }
 
-        /* Product Grid */
-        .collection { padding: 80px 8%; text-align: center; }
-        .collection h2 { font-size: 40px; margin-bottom: 50px; font-weight: 400; }
-        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-        .product-card { text-align: left; position: relative; overflow: hidden; cursor: pointer; }
-        .img-container { position: relative; overflow: hidden; margin-bottom: 20px; }
-        .product-card img { width: 100%; height: 400px; object-fit: cover; transition: transform 0.7s ease; }
+        /* Product Grid (Smart Auto-fit) */
+        .collection { padding: 60px 5%; text-align: center; }
+        .collection h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 40px; font-weight: 400; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .product-card { text-align: left; position: relative; overflow: hidden; cursor: pointer; width: 100%; }
+        .img-container { position: relative; overflow: hidden; margin-bottom: 15px; aspect-ratio: 3/4; }
+        .product-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
         .product-card:hover img { transform: scale(1.05); }
-        .quick-add { position: absolute; bottom: -50px; left: 0; width: 100%; background: rgba(255,255,255,0.9); color: #111; border: none; padding: 15px 0; font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: bottom 0.3s ease; }
+        .quick-add { position: absolute; bottom: -60px; left: 0; width: 100%; background: rgba(255,255,255,0.95); color: #111; border: none; padding: 15px 0; font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: bottom 0.3s ease; }
         .theme-forest .quick-add { background: rgba(0,0,0,0.8); color: #fff; }
         .product-card:hover .quick-add { bottom: 0; }
-        .product-title { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 8px; }
-        .product-price { font-size: 15px; opacity: 0.7; }
+        .product-title { font-family: 'Playfair Display', serif; font-size: 20px; margin-bottom: 5px; }
+        .product-price { font-size: 14px; opacity: 0.7; }
         
-        .view-all { margin-top: 60px; }
+        .view-all { margin-top: 50px; }
 
-        /* Video/Story Section */
-        .story-section { display: flex; padding: 0; background-color: var(--secondary-bg); align-items: center; }
-        .story-content { padding: 80px 8%; width: 50%; }
-        .story-content h2 { font-size: 42px; margin-bottom: 25px; }
-        .story-video { width: 50%; height: 600px; background-image: url('https://images.unsplash.com/photo-1599643478514-4a820c56a8f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center; position: relative; display: flex; justify-content: center; align-items: center; }
-        .play-btn { width: 80px; height: 80px; border-radius: 50%; background: rgba(255,255,255,0.8); display: flex; justify-content: center; align-items: center; cursor: pointer; transition: 0.3s; }
+        /* Video / Brand Story Section */
+        .story-section { display: flex; background-color: var(--secondary-bg); align-items: center; }
+        .story-video { flex: 1; height: 600px; background-image: url('https://images.unsplash.com/photo-1599643478514-4a820c56a8f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center; position: relative; display: flex; justify-content: center; align-items: center; width: 100%; min-height: 400px; }
+        .story-content { flex: 1; padding: 60px 5%; }
+        .story-content h2 { font-size: clamp(28px, 4vw, 42px); margin-bottom: 20px; }
+        .play-btn { width: 70px; height: 70px; border-radius: 50%; background: rgba(255,255,255,0.8); display: flex; justify-content: center; align-items: center; cursor: pointer; transition: 0.3s; }
         .play-btn:hover { transform: scale(1.1); background: #fff; }
-        .play-icon { width: 0; height: 0; border-top: 15px solid transparent; border-bottom: 15px solid transparent; border-left: 25px solid var(--primary-color); margin-left: 5px; }
+        .play-icon { width: 0; height: 0; border-top: 12px solid transparent; border-bottom: 12px solid transparent; border-left: 20px solid var(--primary-color); margin-left: 5px; }
 
         /* Newsletter */
-        .newsletter { text-align: center; padding: 100px 8%; border-bottom: 1px solid rgba(128,128,128,0.2); }
-        .newsletter h2 { font-size: 36px; margin-bottom: 15px; }
-        .newsletter p { margin-bottom: 30px; opacity: 0.7; }
-        .form-group { display: flex; justify-content: center; max-width: 500px; margin: 0 auto; }
-        .form-group input { padding: 15px 20px; width: 70%; border: 1px solid rgba(128,128,128,0.4); background: transparent; color: var(--text-color); font-family: 'Montserrat', sans-serif; outline: none; }
-        .form-group button { width: 30%; border-radius: 0; padding: 15px 0; }
+        .newsletter { text-align: center; padding: 80px 5%; border-bottom: 1px solid rgba(128,128,128,0.2); }
+        .newsletter h2 { font-size: clamp(26px, 4vw, 36px); margin-bottom: 15px; }
+        .newsletter p { margin-bottom: 30px; opacity: 0.7; font-size: 14px; }
+        .form-group { display: flex; justify-content: center; max-width: 500px; margin: 0 auto; gap: 10px; }
+        .form-group input { flex: 1; padding: 15px 20px; border: 1px solid rgba(128,128,128,0.4); background: transparent; color: var(--text-color); font-family: 'Montserrat', sans-serif; outline: none; width: 100%; }
+        .form-group button { padding: 15px 30px; border-radius: 0; }
 
-        /* Footer Space to avoid switcher overlap */
-        footer { height: 100px; }
+        /* Footer */
+        footer { height: 80px; }
+
+        /* Theme Switcher (Fixed Bottom) */
+        .switcher { text-align: center; padding: 12px; background: #fff; border-top: 1px solid #ddd; position: fixed; bottom: 0; width: 100%; z-index: 1000; display: flex; align-items: center; overflow-x: auto; white-space: nowrap; box-shadow: 0 -2px 10px rgba(0,0,0,0.1); }
+        .switcher span { font-weight: 600; margin-right: 15px; font-size: 12px; color: #333; }
+        .switcher button { flex-shrink: 0; margin: 0 4px; padding: 8px 15px; cursor: pointer; border: 1px solid #ccc; background: #fafafa; font-family: 'Montserrat', sans-serif; font-size: 11px; transition: 0.3s; border-radius: 4px; }
+        .switcher button:hover { background: #eee; }
+
+        /* =========================================
+           MOBILE RESPONSIVE RULES (Media Queries) 
+           ========================================= */
+        @media (max-width: 768px) {
+            header { flex-direction: column; text-align: center; }
+            .header-icons { margin-top: 10px; }
+            
+            .hero { flex-direction: column; text-align: center; padding: 40px 5%; }
+            .hero-text { margin-bottom: 20px; }
+            .hero-btns { justify-content: center; flex-direction: column; width: 100%; }
+            .hero-btns .btn { width: 100%; }
+            
+            .story-section { flex-direction: column; }
+            .story-video { min-height: 350px; }
+            .story-content { text-align: center; padding: 40px 5%; }
+            
+            .form-group { flex-direction: column; width: 100%; }
+            .form-group button { width: 100%; }
+            
+            /* Make Quick Add visible on mobile since there is no hover */
+            .quick-add { bottom: 0; padding: 12px 0; font-size: 11px; }
+        }
     </style>
 </head>
 <body>
@@ -152,7 +173,7 @@
             <h1>Modern Elegance, <br><i>Vintage Soul.</i></h1>
             <p>Curated 925 sterling silver pieces designed to be your timeless signature. Delivered in our custom heirloom packaging.</p>
             <div class="hero-btns">
-                <a href="#" class="btn">Shop The Collection</a>
+                <a href="#" class="btn">Shop Collection</a>
                 <a href="#" class="btn btn-outline">Our Story</a>
             </div>
         </div>
@@ -164,7 +185,7 @@
         "Jewelry that speaks before you do."
     </div>
 
-    <!-- Expanded Product Grid -->
+    <!-- Collection Grid -->
     <section class="collection">
         <h2>Featured Pieces</h2>
         <div class="grid">
@@ -200,29 +221,13 @@
                 <div class="product-title">Vintage Pearl Drop</div>
                 <div class="product-price">EGP 1,100</div>
             </div>
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chain">
-                    <button class="quick-add">Add to Cart</button>
-                </div>
-                <div class="product-title">Signature Choker</div>
-                <div class="product-price">EGP 780</div>
-            </div>
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Set">
-                    <button class="quick-add">Add to Cart</button>
-                </div>
-                <div class="product-title">The Heirloom Set</div>
-                <div class="product-price">EGP 1,800</div>
-            </div>
         </div>
         <div class="view-all">
             <a href="#" class="btn btn-outline">View All Pieces</a>
         </div>
     </section>
 
-    <!-- Video / Brand Story Section -->
+    <!-- Video Section -->
     <section class="story-section">
         <div class="story-video">
             <div class="play-btn"><div class="play-icon"></div></div>
@@ -246,15 +251,15 @@
 
     <footer></footer>
 
-    <!-- Theme Switcher (Fixed Bottom) -->
+    <!-- Theme Switcher -->
     <div class="switcher">
-        <span style="font-weight: 600; margin-right: 15px;">Select Theme:</span>
+        <span>Themes:</span>
         <button onclick="document.body.className=''">Emerald</button>
         <button onclick="document.body.className='theme-navy'">Navy</button>
         <button onclick="document.body.className='theme-burgundy'">Burgundy</button>
         <button onclick="document.body.className='theme-onyx'">Onyx</button>
-        <button onclick="document.body.className='theme-rose'">Dusty Rose</button>
-        <button onclick="document.body.className='theme-forest'">Forest & Gold</button>
+        <button onclick="document.body.className='theme-rose'">Rose</button>
+        <button onclick="document.body.className='theme-forest'">Forest</button>
     </div>
 
 </body>
