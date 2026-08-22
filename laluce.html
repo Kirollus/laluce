@@ -8,32 +8,32 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         /* =========================================
-           AMARA LIGHT LUXURY THEMES
+           AMARA LIGHT LUXURY THEMES (GREEN & NAVY FOCUS)
            ========================================= */
         :root {
-            /* Theme 1: Warm Beige */
-            --bg-color: #F8F5F0; --primary-color: #2D2D2D; --accent-color: #C19A6B; 
-            --text-color: #333333; --btn-text: #F8F5F0; --secondary-bg: #EFEBE4;
-        }
-        .theme-ivory {
-            /* Theme 2: Classic Ivory & Navy */
+            /* Theme 1: Classic Ivory & Navy (Default) */
             --bg-color: #FAFAFA; --primary-color: #1B263B; --accent-color: #C5A880; 
             --text-color: #222222; --btn-text: #FAFAFA; --secondary-bg: #F0F0F0;
         }
-        .theme-dustyblue {
-            /* Theme 3: Dusty Blue */
-            --bg-color: #F0F4F8; --primary-color: #4A5A6A; --accent-color: #9BA8B5; 
-            --text-color: #2C3E50; --btn-text: #F0F4F8; --secondary-bg: #E4EBF1;
+        .theme-green {
+            /* Theme 2: Hunter Green (أخضر داكن) */
+            --bg-color: #F0F4F1; --primary-color: #1A3626; --accent-color: #C19A6B; 
+            --text-color: #1A3626; --btn-text: #F0F4F1; --secondary-bg: #E3EBE5;
         }
-        .theme-sage {
-            /* Theme 4: Sage Green */
-            --bg-color: #F3F5F2; --primary-color: #4A5D4E; --accent-color: #D4AF37; 
-            --text-color: #2E3B32; --btn-text: #F3F5F2; --secondary-bg: #E8EBE6;
+        .theme-olive {
+            /* Theme 3: Vintage Olive (زيتي) */
+            --bg-color: #F4F5F0; --primary-color: #4A5338; --accent-color: #D4AF37; 
+            --text-color: #2E3322; --btn-text: #F4F5F0; --secondary-bg: #EAECE4;
         }
-        .theme-blush {
-            /* Theme 5: Dusty Rose */
-            --bg-color: #FDF9F9; --primary-color: #5A2A3A; --accent-color: #D4A5B4; 
-            --text-color: #4A3A40; --btn-text: #FDF9F9; --secondary-bg: #F5EEF0;
+        .theme-navy {
+            /* Theme 4: Deep Navy (كحلي عميق) */
+            --bg-color: #F0F2F5; --primary-color: #0A192F; --accent-color: #778DA9; 
+            --text-color: #0A192F; --btn-text: #F0F2F5; --secondary-bg: #E1E5ED;
+        }
+        .theme-teal {
+            /* Theme 5: Dark Teal (بترولي) */
+            --bg-color: #F0F5F5; --primary-color: #183F45; --accent-color: #C5A880; 
+            --text-color: #183F45; --btn-text: #F0F5F5; --secondary-bg: #E2ECEC;
         }
 
         /* Base Styles */
@@ -123,7 +123,7 @@
         .footer-col h3 { font-size: 16px; margin-bottom: 20px; color: var(--primary-color); font-family: 'Montserrat', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;}
         .footer-col p { opacity: 0.7; line-height: 1.8; margin-bottom: 10px;}
         .footer-col a { display: block; color: var(--text-color); text-decoration: none; opacity: 0.7; margin-bottom: 10px; transition: 0.3s;}
-        .footer-col a:hover { opacity: 1; color: var(--accent-color); }
+        .footer-col a:hover { opacity: 1; color: var(--primary-color); }
         .footer-bottom { grid-column: 1 / -1; text-align: center; padding-top: 40px; border-top: 1px solid rgba(0,0,0,0.05); opacity: 0.5; margin-top: 20px;}
 
         /* Theme Switcher */
@@ -175,7 +175,7 @@
         <img src="https://images.unsplash.com/photo-1599643478514-4a820c56a8f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Amara Jewelry" class="hero-img">
     </section>
 
-    <!-- NEW: Categories Section -->
+    <!-- Categories Section -->
     <section class="categories">
         <h2 style="font-family: 'Playfair Display'; font-size: 28px; font-weight: 400; color: var(--primary-color);">Shop by Category</h2>
         <div class="cat-grid">
@@ -202,7 +202,7 @@
         "A piece of the night sky, crafted in 925 Sterling Silver."
     </div>
 
-    <!-- EXPANDED: Collection Grid (6 items) -->
+    <!-- Collection Grid -->
     <section class="collection">
         <h2>Curated Selection</h2>
         <div class="grid">
@@ -230,7 +230,6 @@
                 <div class="product-title">Astra Bracelet</div>
                 <div class="product-price">EGP 620</div>
             </div>
-            <!-- Extra 3 Items -->
             <div class="product-card">
                 <div class="img-container">
                     <img src="https://images.unsplash.com/photo-1602752251090-5fc568cc2a25?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Necklace">
@@ -261,13 +260,14 @@
         </div>
     </section>
 
-    <!-- NEW: Testimonial Section -->
+    <!-- Testimonial Section -->
     <section class="testimonial">
         <div class="test-stars">★★★★★</div>
         <div class="test-quote">"The unboxing experience was absolutely magical. The wax seal, the heavy box, and the quality of the silver are unmatched. It feels like a genuine heirloom."</div>
         <div class="test-author">Sara M. — Verified Buyer</div>
     </section>
 
+    <!-- The Unboxing Experience -->
     <section class="story-section">
         <div class="story-img"></div>
         <div class="story-content">
@@ -277,7 +277,7 @@
         </div>
     </section>
 
-    <!-- NEW: Newsletter Section -->
+    <!-- Newsletter Section -->
     <section class="newsletter">
         <h2>Join The Inner Circle</h2>
         <p>Subscribe to receive exclusive access to new collections, private sales, and styling tips.</p>
@@ -287,7 +287,7 @@
         </div>
     </section>
 
-    <!-- NEW: Expanded Footer -->
+    <!-- Expanded Footer -->
     <footer>
         <div class="footer-col">
             <div class="logo" style="font-size: 24px; text-align: left; margin-bottom: 15px;">AMARA</div>
@@ -321,11 +321,11 @@
     <!-- Theme Switcher -->
     <div class="switcher">
         <span>Select Palette:</span>
-        <button onclick="changeTheme('', this)" class="active-btn">Warm Beige</button>
-        <button onclick="changeTheme('theme-ivory', this)">Classic Ivory</button>
-        <button onclick="changeTheme('theme-dustyblue', this)">Dusty Blue</button>
-        <button onclick="changeTheme('theme-sage', this)">Sage Green</button>
-        <button onclick="changeTheme('theme-blush', this)">Dusty Rose</button>
+        <button onclick="changeTheme('', this)" class="active-btn">Classic Ivory</button>
+        <button onclick="changeTheme('theme-green', this)">Hunter Green</button>
+        <button onclick="changeTheme('theme-olive', this)">Vintage Olive</button>
+        <button onclick="changeTheme('theme-navy', this)">Deep Navy</button>
+        <button onclick="changeTheme('theme-teal', this)">Dark Teal</button>
     </div>
 
     <script>
